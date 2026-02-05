@@ -1,1 +1,1 @@
-# C-
+Just c++, learn n enjoy.
